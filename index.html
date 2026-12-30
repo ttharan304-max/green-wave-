@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Green Wave | Street Lighting</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><div class="eyebrow">TEAM GREEN WAVE · SMART MOBILITY</div><h1>Street light monitoring</h1><p>Live simulation of a ten-light street lighting network.</p></header>
+<section class="controls"><label>Ambient light <output id="lux"></output><input id="ambient" type="range" min="0" max="100" value="20"></label><label>Light location <select id="selected"></select></label><div class="actions"><button id="lampFault">Toggle lamp fault</button><button id="wifiFault">Toggle Wi-Fi link</button><button id="reset">Reset simulation</button></div></section>
+<section class="stats" id="stats"></section><h2>Street light network</h2><section id="lights" class="grid"></section><h2>Alert log</h2><p>Events appear when a fault or connection state changes.</p><ul id="alerts" aria-live="polite"></ul><footer>Team Green Wave · Simulation mode · No physical hardware connected</footer></main><script src="app.js"></script></body></html>
